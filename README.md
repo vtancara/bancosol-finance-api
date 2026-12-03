@@ -7,8 +7,8 @@ API REST en .NET 10 y PostgreSQL para registrar ingresos en bolivianos (BOB) y d
 | Recurso | URL |
 |---|---|
 | Repositorio | https://github.com/vtancara/bancosol-finance-api |
-| API desplegada | _pendiente_ |
-| Swagger | _pendiente_ (`<url-api>/swagger`) |
+| API desplegada | https://api-production-14b9adcb.up.railway.app |
+| Swagger | https://api-production-14b9adcb.up.railway.app/swagger |
 
 Sin credenciales: la API es pública (ver decisiones).
 
